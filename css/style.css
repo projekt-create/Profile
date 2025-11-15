@@ -24,7 +24,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #0080ff;
+  background-color: #ffffff;
   padding: 0px 40px;
   margin-top: 30px;
   border-radius: 15px;
@@ -32,7 +32,7 @@ body {
 .header .Logo {
   font-size: 30px;
   font-weight: 700;
-  color: rgb(208, 246, 255);
+  color: rgb(44, 44, 44);
   cursor: pointer;
 }
 .header .list {
@@ -42,12 +42,12 @@ body {
 .header .list__text {
   font-size: 20px;
   font-weight: 500;
-  color: rgb(190, 251, 255);
+  color: rgb(0, 0, 0);
   cursor: pointer;
   transition: 0.5s;
 }
 .header .list__text:hover {
-  color: white;
+  color: rgb(75, 75, 75);
   text-decoration: underline;
   transition: 0.5s;
 }
